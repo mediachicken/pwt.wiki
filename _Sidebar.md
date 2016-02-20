@@ -2,5 +2,5 @@
 - [Home](Home)
 
 # Tutorials
-- [Installing pwt](Installing-pwt)
-- [Installing EncFS](Installing-EncFS)
+1. [Installing EncFS](Installing-EncFS)
+2. [Installing pwt](Installing-pwt)
