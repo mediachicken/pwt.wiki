@@ -1,4 +1,3 @@
-
 # Who can install pwt?
 Currently pwt is only a one man show and it's being developed/tested on Ubuntu 14.04 and OS X 10.11. However, it should run inside any *NIX based terminal emulator that has support for encfs.
 
