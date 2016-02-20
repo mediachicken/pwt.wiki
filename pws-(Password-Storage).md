@@ -13,7 +13,7 @@ There's 3 layers involved in storing your passwords. Starting from the bottom, y
 
 3. **The Password Libraries**
 
-    The password libraries and the individual csv files that you save your passwords to. They are located inside your password storage and get automatically encrypted with the password storage.
+    The password libraries are the individual csv files that you save your passwords to. They are located inside your password storage and get automatically encrypted with the password storage.
 
     The schema of the library csv files are:
 
