@@ -19,7 +19,7 @@ There's 3 layers involved in storing your passwords. Starting from the bottom, y
 
         Description,Address,Username,Password
 
-    All of the columns are stored in plain text except for the Password column. The password is encrypted with AES-256 encryption using a personally generated [password key](Password-Key) on your local computer. The passwords will only ever be viewable by those who share the same password key.
+    All of the columns are stored in plain text except for the Password column. The password is encrypted with AES-256 encryption using a personally generated [password key](Password-Keys) on your local computer. The passwords will only ever be viewable by those who share the same password key.
 
 
 ## Reference
