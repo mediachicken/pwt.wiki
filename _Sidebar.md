@@ -10,3 +10,5 @@
 - [pwg (Password-Generator)](pwg-(Password-Generator))
 - [pwk (Password-Key)](pwk-(Password-Key))
 - [pwl (Password-Library)](pwl-(Password-Library))
+- [pwc (Password-Crypto)](pwc-(Password-Crypto))
+- [pwf (Password-Finder)](pwf-(Password-Finder))
