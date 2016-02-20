@@ -9,7 +9,7 @@ There's 3 layers involved in storing your passwords. Starting from the bottom, y
 
 2. **The Decrypted Password Storage**.
 
-    This is the folder that holds all of your password libraries in a decrypted, editable state. If you are storing your library on your computer, this is location at `~/.pws/` by default. You will first need to decrypt your password storage in order to edit any of the files at this location. It it **highly advisable** to never manually edit the files in this folder. I encourage you to edit your password libraries using the tools bundled in pwt instead. Editing manually may result in data corruption or unreadable libraries.
+    This is the folder that holds all of your password libraries in a decrypted, editable state. If you are storing your library on your computer, this is location at `~/.pws/` by default. You will first need to decrypt your password storage in order to edit any of the files at this location. It is **highly advisable** to never manually edit the files in this folder. I encourage you to edit your password libraries using the tools bundled in pwt instead. Editing manually may result in data corruption or unreadable libraries.
 
 3. **The Password Libraries**
 
