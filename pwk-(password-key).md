@@ -1,4 +1,4 @@
-pwk is a handy little utility used for managing [password keys](../password-keys).
+pwk is a handy little utility used for managing [password keys](password-keys).
 
 :warning: If you modify or lose your password key after you've already saved passwords, your saved passwords will be irretrievable! Protect your password key with your life! :warning: 
 
